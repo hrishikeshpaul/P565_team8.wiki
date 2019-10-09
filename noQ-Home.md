@@ -1,0 +1,5 @@
+Our product, noQ., aims to reduce the strife seen at career fairs by implementing various pre-screening measures so that only the most qualified students can meet with companies on the day of the fair. In doing so, students will be able to skip the line at their preferred companies if they are qualified for positions they are applying to, companies can filter certain skills that will be needed for their positions, and will create a more pleasant career fair experience as a whole.
+
+
+The system is intended to be used for both recruiters and applicants to undergo screening procedures that can be done before an on-campus career fair, thus applicants should be able to review available positions and send their profile along with their applications to recruiters before the career fair, and recruiters should have the ability to post available positions and access applicants' profiles remotely and inform applicants about the result and next steps. The system should give user ability to access corresponding data remotely and should not be operating environment dependent.
+
