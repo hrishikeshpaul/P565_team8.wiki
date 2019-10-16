@@ -2,14 +2,14 @@
 
 This is the page where the user will be routed to after logging in. There is where all the jobs will be listed. The user can select to apply to a job or pass the job. 
 
-### Font-End
+### Front-End
 
 These are the tentative front-end requirements,
 
 1. Nav-bar at the top that has the noQ logo, message icon-button and the profile icon button.
 2. Below the navbar you have an area to select the filters. The filters could be to bucket the jobs according to the roles required, skills required and location.
-3. Each company will be a card in the coursel with the image. One hover it'll show the name, location and skills, and 2 buttons - accept or reject. 
-4. On clicking o na company, we have a modal popup with the required information.
+3. Each company will be a card in the carousel with the image. One hover it'll show the name, location and skills, and 2 buttons - accept or reject. 
+4. On clicking on a company, we have a modal popup with the required information.
 5. *[Tentative]* Pressing on any of the button should have the 'swipe' animation. The scrolling of the company cards should also be smooth. 
 
 ### Back-End
